@@ -13,7 +13,7 @@ C'est un projet communautaire indépendant de F3niix, non affilié à The Indie 
 - Notes de version : [page de la version 1.0.0](https://github.com/F3niix/avania-manager-releases/releases/tag/v1.0.0)
 - Toutes les versions : [page des publications](https://github.com/F3niix/avania-manager-releases/releases)
 
-Si Avania ~ Manager est déjà installé, vous n'avez rien à télécharger : l'application vous propose la mise à jour elle-même, et elle ne l'installe qu'après votre confirmation.
+Si Avania ~ Manager est déjà installé, vous n'avez rien à télécharger : l'application vous propose la mise à jour elle-même, et elle ne l'installe que lorsque vous le demandez.
 
 ### Vérifier le fichier téléchargé (facultatif)
 
