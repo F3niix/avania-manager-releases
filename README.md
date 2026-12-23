@@ -65,7 +65,7 @@ Ce qui est en place :
 
 ## Confidentialité
 
-Ce que l'application garde sur votre PC, ce qu'elle envoie, à qui, combien de temps et comment l'arrêter : [politique de confidentialité](CONFIDENTIALITE.md). Le texte à jour pour la 1.1.0 est dans l'application, dans Paramètres › À propos et assistance › « Confidentialité ».
+Ce que l'application garde sur votre PC, ce qu'elle envoie, à qui, combien de temps et comment l'arrêter : [politique de confidentialité](CONFIDENTIALITE.md). Le même texte est dans l'application, dans Paramètres › À propos et assistance › « Confidentialité ».
 
 ## Signaler un problème ou poser une question
 
