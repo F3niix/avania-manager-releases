@@ -4,13 +4,13 @@ Avania ~ Manager est une application Windows gratuite qui aide à gérer Project
 
 C'est un projet communautaire indépendant de F3niix, non affilié à The Indie Stone ni à Valve.
 
-## Télécharger la version 1.0.0
+## Télécharger la version 1.1.0
 
-**[Télécharger Avania-Manager-1.0.0-Setup.exe](https://github.com/F3niix/avania-manager-releases/releases/download/v1.0.0/Avania-Manager-1.0.0-Setup.exe)**
+**[Télécharger Avania-Manager-1.1.0-Setup.exe](https://github.com/F3niix/avania-manager-releases/releases/download/v1.1.0/Avania-Manager-1.1.0-Setup.exe)**
 
-- Taille : 15,6 Mo (16 330 083 octets)
-- SHA-256 : `709cd4ac365edacf3dbff589b41784f250c9feb9c3fd803b07d4de257f1e5da4`
-- Notes de version : [page de la version 1.0.0](https://github.com/F3niix/avania-manager-releases/releases/tag/v1.0.0)
+- Taille : 15,8 Mo (16 577 122 octets)
+- SHA-256 : `c1cf0681a5fa457d198f2bc7607469e479fa8b62784d5636b73e16274c88b80e`
+- Notes de version : [page de la version 1.1.0](https://github.com/F3niix/avania-manager-releases/releases/tag/v1.1.0)
 - Toutes les versions : [page des publications](https://github.com/F3niix/avania-manager-releases/releases)
 
 Si Avania ~ Manager est déjà installé, vous n'avez rien à télécharger : l'application vous propose la mise à jour elle-même, et elle ne l'installe que lorsque vous le demandez.
@@ -20,7 +20,7 @@ Si Avania ~ Manager est déjà installé, vous n'avez rien à télécharger : l
 Dans PowerShell, depuis le dossier où se trouve le fichier :
 
 ```powershell
-Get-FileHash .\Avania-Manager-1.0.0-Setup.exe -Algorithm SHA256
+Get-FileHash .\Avania-Manager-1.1.0-Setup.exe -Algorithm SHA256
 ```
 
 Le résultat doit être identique à l'empreinte SHA-256 ci-dessus. S'il diffère, ne lancez pas le fichier et signalez-le.
@@ -35,7 +35,7 @@ Le résultat doit être identique à l'empreinte SHA-256 ci-dessus. S'il diffèr
 
 ## Installer
 
-1. Téléchargez `Avania-Manager-1.0.0-Setup.exe` avec le lien ci-dessus.
+1. Téléchargez `Avania-Manager-1.1.0-Setup.exe` avec le lien ci-dessus.
 2. Lancez-le et suivez l'installeur, en français.
 
 ### Si Windows affiche « Windows a protégé votre PC »
@@ -43,7 +43,7 @@ Le résultat doit être identique à l'empreinte SHA-256 ci-dessus. S'il diffèr
 L'installeur n'est pas signé numériquement (voir plus bas). Le filtre SmartScreen de Windows peut alors afficher « Windows a protégé votre PC » pour un programme qu'il connaît encore peu. Pour continuer :
 
 1. Cliquez sur **Informations complémentaires**.
-2. Vérifiez que le fichier est bien `Avania-Manager-1.0.0-Setup.exe`, téléchargé depuis cette page.
+2. Vérifiez que le fichier est bien `Avania-Manager-1.1.0-Setup.exe`, téléchargé depuis cette page.
 3. Cliquez sur **Exécuter quand même**.
 
 Ne le faites que pour un fichier téléchargé depuis cette page, et dont l'empreinte SHA-256 correspond.
@@ -65,7 +65,7 @@ Ce qui est en place :
 
 ## Confidentialité
 
-Ce que l'application garde sur votre PC, ce qu'elle envoie, à qui, combien de temps et comment l'arrêter : [politique de confidentialité](CONFIDENTIALITE.md). Le même texte est dans l'application, dans Paramètres › À propos et assistance › « Confidentialité ».
+Ce que l'application garde sur votre PC, ce qu'elle envoie, à qui, combien de temps et comment l'arrêter : [politique de confidentialité](CONFIDENTIALITE.md). Le texte à jour pour la 1.1.0 est dans l'application, dans Paramètres › À propos et assistance › « Confidentialité ».
 
 ## Signaler un problème ou poser une question
 
