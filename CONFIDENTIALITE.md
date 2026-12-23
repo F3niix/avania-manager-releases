@@ -1,6 +1,6 @@
 # Politique de confidentialité d'Avania ~ Manager
 
-Version du 22 décembre 2026, pour Avania ~ Manager 1.1.0 et les versions suivantes tant que ce texte n'a pas changé.
+Version du 23 décembre 2026, pour Avania ~ Manager à partir de la version 1.0.2, y compris la version 1.1.0, et pour les versions suivantes tant que ce texte n'a pas changé.
 
 Avania ~ Manager est un projet communautaire indépendant de F3niix, non affilié à The Indie Stone ni à Valve. Ce texte décrit ce que l'application garde sur votre PC, ce qu'elle envoie, à qui et quand, combien de temps et comment l'arrêter. Il suit le fonctionnement réel de l'application : chaque service nommé ici est aussi listé dans Paramètres › Comptes et confidentialité › Services contactés.
 
