@@ -1,6 +1,6 @@
 # Politique de confidentialité d'Avania ~ Manager
 
-Version du 23 décembre 2026, pour Avania ~ Manager à partir de la version 1.0.2, y compris la version 1.1.0, et pour les versions suivantes tant que ce texte n'a pas changé.
+Version du 25 décembre 2026, pour Avania ~ Manager à partir de la version 1.0.3, et pour les versions suivantes tant que ce texte n'a pas changé.
 
 Avania ~ Manager est un projet communautaire indépendant de F3niix, non affilié à The Indie Stone ni à Valve. Ce texte décrit ce que l'application garde sur votre PC, ce qu'elle envoie, à qui et quand, combien de temps et comment l'arrêter. Il suit le fonctionnement réel de l'application : chaque service nommé ici est aussi listé dans Paramètres › Comptes et confidentialité › Services contactés.
 
@@ -22,6 +22,7 @@ Rien de ce qui suit ne quitte votre PC.
 
 - **Paramètres** : `%APPDATA%\Avania-Launcher\settings.json`, avec une copie de la dernière version lisible (`settings.json.last-good`).
 - **Données de l'application** : `%LOCALAPPDATA%\Avania-Launcher\Data` par défaut (vous pouvez déplacer ce dossier dans Paramètres › Dossiers et stockage). On y trouve vos profils de mods, l'historique d'activité, les caches (liste des serveurs, pays des serveurs, aperçus) et, pour les serveurs rejoints depuis Avania ~ Manager, la liste des éléments du Workshop demandés à votre dernière connexion, lue dans le journal du jeu, les copies de vos sauvegardes de jeu et, si un fichier est trouvé endommagé, une copie datée de ce fichier (trois au plus par fichier).
+- **Historique du ping et de l'affluence** : le fichier `server-readings.json` du dossier de données. Pour vos serveurs favoris et ceux que vous avez rejoints, il garde l'adresse du serveur et, à chaque relevé, la date, le nombre de joueurs, le nombre de places et le ping. Il sert seulement à afficher le graphique sur 7 jours de la fiche d'un serveur. Les relevés viennent des actualisations de la liste et des fiches : aucune demande de plus n'est envoyée, et rien n'est transmis au service des modpacks Avania. Pour l'arrêter ou l'effacer : Paramètres › Comptes et confidentialité › « Garder l'historique du ping et de l'affluence ».
 - **Préférences de l'interface** : dans le profil du moteur d'affichage WebView2, `%APPDATA%\fr.avania.launcher.beta` et `%LOCALAPPDATA%\fr.avania.launcher.beta` (filtres, favoris, colonnes, dernier profil Steam affiché).
 - **Coffre de Windows** (Gestionnaire d'identification, section « Informations d'identification Windows ») : le jeton de votre session Steam vérifiée, et seulement si vous les avez saisis, votre jeton GitHub, votre clé Steam Web API, les mots de passe d'administration, RCON et FTP de vos serveurs hébergés, vos webhooks et jetons de bot Discord. Si le coffre n'est pas disponible sur votre PC, ces valeurs vont dans un fichier `secrets.json` du dossier de données, lisible par votre seul compte Windows.
 - **Dossier du jeu** : Avania ~ Manager écrit dans `Zomboid\Lua\pzmm` les fichiers qui servent à dialoguer avec le jeu, et dans vos listes de mods. Vos sauvegardes de jeu ne sont modifiées que par les actions que vous confirmez dans l'onglet Sauvegardes, après une copie automatique.
@@ -43,6 +44,7 @@ Toute connexion à Internet laisse voir votre adresse IP au service contacté. C
 - **Pays des serveurs** : le pays de chaque serveur affiché est d'abord cherché dans la base DB-IP Lite intégrée à l'application, sans demande sur Internet. Seules les adresses publiques des serveurs affichés que cette base ne place pas sont envoyées à `api.country.is` ; jamais votre adresse, jamais une adresse privée. Les réponses sont gardées 30 jours. Pour couper : Paramètres › Comptes et confidentialité › « Afficher le pays des serveurs ».
 - **Traduction MyMemory** (`api.mymemory.translated.net`) : seulement si vous activez « Traduire les actualités avec un service tiers » et que la traduction intégrée de Windows n'est pas disponible. Le texte des actualités y est envoyé, 5 000 caractères par jour au plus, sans aucune donnée personnelle.
 - **Serveurs de jeu** : dans l'onglet Serveurs du Multijoueur, l'application demande à chaque serveur listé son nombre de joueurs, sa carte et ses mods ; chaque serveur voit alors votre adresse IP. Les réponses sont gardées 14 jours sur votre PC. Une adresse saisie dans « Connexion directe » n'est contactée que sur votre clic.
+- **Réseau local** : seulement quand vous cliquez sur « Chercher » dans la fenêtre « Chercher sur le réseau local ». Une seule question est envoyée à votre réseau, répétée une fois, sur un seul port ; elle ne part pas sur Internet. Les serveurs qui répondent sont ensuite interrogés directement, comme ceux de la liste. Les résultats sont affichés, sans être transmis.
 - **Discord et FTP** : seulement si vous avez réglé un webhook, un bot Discord ou un accès FTP pour un serveur que vous hébergez ; les messages vont alors à l'adresse que vous avez indiquée.
 - **Microsoft** : le moteur d'affichage WebView2 de Windows se connecte à Microsoft au démarrage de la fenêtre, indépendamment d'Avania ~ Manager.
 - **Liens externes** (BattleMetrics, Avania ~ Héberg, playit.gg, pages Steam ou GitHub) : ouverts dans votre navigateur, seulement sur votre clic. Avania ~ Manager ne les contacte pas lui-même.
@@ -57,6 +59,7 @@ Toute connexion à Internet laisse voir votre adresse IP au service contacté. C
 
 - **Historique d'activité** : 90 jours et 5 000 événements par défaut (au choix : 30, 90 ou 365 jours ; 500, 1 000 ou 5 000 événements).
 - **Réponses des serveurs de jeu** : 14 jours.
+- **Historique du ping et de l'affluence** : 14 jours, un relevé par heure et par serveur au plus, 200 serveurs au plus. Les relevés d'un serveur retiré de vos favoris et de vos connexions sont supprimés au relevé suivant.
 - **Pays des serveurs demandés à api.country.is** : 30 jours.
 - **Copies de vos sauvegardes de jeu** : les 5 plus récentes de chaque partie par défaut (réglable dans Paramètres › Suppression et copies de secours).
 - **Copies de fichiers endommagés** : les 3 plus récentes de chaque fichier.
@@ -71,7 +74,7 @@ Toute connexion à Internet laisse voir votre adresse IP au service contacté. C
 ## Vos choix et vos droits
 
 - **Couper un envoi** : les rapports d'installation, le partage des listes de mods des serveurs, la traduction par un service tiers, le pays des serveurs et la recherche de nouvelles versions au démarrage se règlent dans les Paramètres.
-- **Effacer sur votre PC** : « Effacer l'historique » dans le Centre d'activité ; « Se déconnecter » dans le menu du compte ; le jeton GitHub et la clé Steam Web API se retirent du coffre dans Paramètres › Comptes et confidentialité ; le dossier de données peut être supprimé après la désinstallation.
+- **Effacer sur votre PC** : « Effacer l'historique » dans le Centre d'activité ; « Effacer l'historique… » du ping et de l'affluence dans Paramètres › Comptes et confidentialité ; « Se déconnecter » dans le menu du compte ; le jeton GitHub et la clé Steam Web API se retirent du coffre dans Paramètres › Comptes et confidentialité ; le dossier de données peut être supprimé après la désinstallation.
 - **Sur le service des modpacks** : vous pouvez modifier ou supprimer vos publications et vos commentaires vous-même. Pour obtenir une copie de vos données ou la suppression de votre profil, écrivez par le Discord d'Avania ou la page GitHub du projet.
 - Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et d'opposition sur vos données. Si vous estimez que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (www.cnil.fr).
 
